@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.RPlayerApp" parent="android:Theme.Material.Light.NoActionBar"
+       />
+
+    <style name="MySplashTheme" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splishColor</item>
+        <item name="postSplashScreenTheme">@style/Theme.RPlayerApp</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splish_logo</item>
+        <item name="android:duration">3000</item>
+        <item name="android:statusBarColor">@color/splishColor</item>
+        <item name="android:navigationBarColor">@color/splishColor</item>
+    </style>
+</resources>
